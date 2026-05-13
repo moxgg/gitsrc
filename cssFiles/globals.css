@@ -1,0 +1,49 @@
+:root{
+  /* ===PAGE COLOURS=== */
+  --TopBarColour: #808080;
+  --BoxShadowColour: black;
+  --SideBarColour: rgb(185, 185, 185);
+
+  /*===LOGIN CARD===*/
+  --LoginCardColour:rgb(200, 200, 200);
+
+  /*===OTHER GLOBALS=== */
+  --OutlineColour: black;
+
+  /*===EDUCATION PAGE===*/
+  --VideosColour: rgb(76, 175, 80);
+  --VideosHoverColour: rgb(51, 114, 54);
+  --VideoTextColour:rgb(248, 252, 0);
+
+  --ComicsColour: rgb(52, 152, 219);
+  --ComicsHoverColour: rgb(27, 91, 193);
+  --ComicsTextColour:rgb(248, 252, 0);;
+
+  --GamesColour: rgb(155, 89, 182);
+  --GamesHoverColour: rgb(130, 28, 156);
+  --GamesTextColour:rgb(248, 252, 0);
+
+
+}
+*{
+    font-family:sans-serif;
+    
+}
+html {
+  scrollbar-width: large;
+  scrollbar-color: yellow   blue;
+}
+
+a{
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+a:hover{
+  color: black;
+}
+
+.logo{
+  width:150px;
+  height:auto;
+}

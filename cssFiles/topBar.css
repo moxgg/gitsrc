@@ -1,0 +1,74 @@
+
+.topBar{
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background-color: var(--TopBarColour);
+  color: white;
+  height: 100px;
+  padding: 20px;
+}
+
+.rightSide{
+  display: flex;
+  gap:20px;
+  align-items: center;
+}
+
+.profile{
+  color:white;
+}
+
+.websiteName{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  text-decoration: underline;
+}
+
+/* ======TOPBAR.CSS====== */
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .topBar{
+    height: 80px;
+    padding: 15px;
+  }
+
+  .websiteName{
+    font-size: 30px;
+  }
+
+  .rightSide{
+    gap: 15px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .topBar{
+    height: auto;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .websiteName{
+    position: static;
+    transform: none;
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .rightSide{
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+}

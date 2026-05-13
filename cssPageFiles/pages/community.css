@@ -1,0 +1,29 @@
+.pageContent{
+    display: grid;
+    grid-template-rows: 70px 1fr 1fr;
+    border:2px solid black;
+    padding: 0px;
+}
+/* FIRST SECTION */
+.section1{
+    background-color: green;
+
+}
+
+.section1 h2{
+    margin-left: 5px;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+/* SECOND SECTION */
+
+.section2{
+    background-color: red;
+}
+
+/* THIRD SECTION */
+
+.section3{
+    background-color: blue;
+}

@@ -1,0 +1,44 @@
+
+
+.sideNavigation {
+    margin-top: 5px;
+
+    width: 200px;
+    height: 700px;
+    background-color: var(--SideBarColour);
+    
+
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    border: 1px solid var(--OutlineColour);
+
+
+}
+
+.sideNavigation a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+    font-size: 30px;
+    text-align: center;
+    display: block;
+    padding: 15px;
+    border-top: 1px solid var(--OutlineColour);
+    border-bottom: 1px solid var(--OutlineColour);
+        -webkit-text-stroke: 1px var(--OutlineColour);
+
+   
+
+}
+
+.sideNavigation a:hover {
+    background-color: gray;
+    transform: scale(1.08);
+    transition: 0.1s ease;
+
+}
+.sideNavigation a.active{
+    background-color: gray;
+}
