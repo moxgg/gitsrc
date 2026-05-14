@@ -1,0 +1,396 @@
+/* ===============GLOBALS.CSS=============== */
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .logo{
+    width: 120px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .logo{
+    width: 90px;
+  }
+
+  a{
+    font-size: 14px;
+  }
+
+}
+
+/* ===============SIDENAVIGATION.CSS=============== */
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .sideNavigation{
+    width: 160px;
+    height: auto;
+    gap: 20px;
+  }
+
+  .sideNavigation a{
+    font-size: 24px;
+    padding: 12px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .sideNavigation{
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 10px;
+  }
+
+  .sideNavigation a{
+    font-size: 18px;
+    padding: 10px;
+    white-space: nowrap;
+  }
+
+}
+
+/*===============EDUCATION PAGE.CSS===============*/
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .sections{
+    gap: 40px;
+    height: 420px;
+  }
+
+  .pageContent h2{
+    font-size: 26px;
+  }
+
+  .sections h2{
+    font-size: 22px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .sections{
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 150px);
+
+    gap: 15px;
+    height: auto;
+  }
+
+  .pageContent h2{
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .sections h2{
+    font-size: 20px;
+  }
+
+}
+
+/*===============PAGE LAYOUT.CSS===============*/
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .mainContent{
+    grid-template-columns: 180px 1fr 200px;
+    gap: 5px;
+    max-height: calc(100vh - 100px);
+  }
+
+  .tipstricksContent{
+    height: 450px;
+  }
+
+  .tipstricksContent li{
+    padding: 15px;
+  }
+
+}
+
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .mainContent{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    max-height: none;
+  }
+
+  .sideNavigation{
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .tipsNtricks{
+    width: 100%;
+  }
+
+  .tipstricksContent{
+    height: 600px;
+  }
+
+  .pageContent{
+      height: 750px;
+      max-height: 1000px;
+    }
+
+}
+
+/*===============VIDEOS.CSS===============*/
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .pageContent{
+    grid-template-rows: 50px 1fr 60px;
+  }
+
+  .pageContent a{
+    font-size: 24px;
+  }
+
+  .section1{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .videoEmbed{
+    width: 100%;
+    height: auto;
+  }
+
+  .backButton,.gameButton{
+    width: 180px;
+    padding: 12px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .pageContent{
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .pageContent a{
+    font-size: 20px;
+  }
+
+  .section1{
+    grid-template-columns: 1fr;
+  }
+
+  .section1,.section2,.section3,.subsection2, .subsection3{
+    flex-direction: column;
+  }
+
+  .videoEmbed{
+    width: 100%;
+    height: auto;
+  }
+
+  .backButton,.gameButton{
+    width: 100%;
+    margin-left: 0;
+    padding: 12px;
+  }
+
+}
+
+
+/* ===============TOPBAR.CSS=============== */
+
+/* ===TABLET=== */
+@media (max-width: 1024px){
+
+  .topBar{
+    height: 80px;
+    padding: 15px;
+    border-radius: 20px;
+  }
+
+  .websiteName{
+    font-size: 30px;
+  }
+
+  .tipsAndTricksBar{
+    gap: 15px;
+  }
+
+}
+
+/* ===MOBILE=== */
+@media (max-width: 768px){
+
+  .topBar{
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .leftSide,.rightSide{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .websiteName{
+    position: static;
+    transform: none;
+    font-size: 24px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .logo{
+    max-width: 120px;
+    height: auto;
+  }
+
+  body{
+    overflow-x: hidden;
+  }
+
+}
+
+/* ===============EDUCATION.CSS=============== */
+
+/* ===TABLET=== */
+@media screen and (max-width: 1024px){
+
+    
+
+    .activities1,.activities2,.activities3{
+        width: 260px;
+        height: 350px;
+    }
+
+    .pageContent h2{
+        font-size: 26px;
+    }
+
+}
+
+/* ===MOBILE=== */
+@media screen and (max-width: 768px){
+
+    .activities1,.activities2,.activities3{
+        width: 90%;
+        max-width: 320px;
+        height: 280px;
+    }
+
+    .pageContent h2{
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .content h1{
+        margin-left: 0px;
+        text-align: center;
+    }
+
+}
+
+/* ===============GAMES.CSS=============== */
+
+/* ===TABLET=== */
+@media screen and (max-width: 1024px){
+
+    .game1,.game2,.game3,.game4{
+        width: 10px;
+        height: 350px;
+    }
+
+    .pageContent h2{
+        font-size: 26px;
+    }
+
+}
+
+/* ===MOBILE=== */
+@media screen and (max-width: 768px){
+
+    .game1,.game2,.game3,.game4{
+        width: 90%;
+        width: 200px;
+        height: 100px;
+    }
+    .pageContent h2{
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .content h1{
+        margin-left: 0px;
+        text-align: center;
+    }
+
+}
+
+/* ===============COMICS.CSS=============== */
+
+/* ===TABLET=== */
+@media screen and (max-width: 1024px){
+
+
+  
+    .comic1,.comic2,.comic3,.comic4,.comic5,.comic6{
+        width: 10px;
+        height: 350px;
+    }
+
+    .pageContent h2{
+        font-size: 26px;
+    }
+
+}
+
+/* ===MOBILE=== */
+@media screen and (max-width: 768px){
+    .comicMenu{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+    }
+
+    .comic1,.comic2,.comic3,.comic4,.comic5,.comic6{
+        width: 90%;
+        width: 200px;
+        height: 100px;
+    }
+    .pageContent h2{
+        font-size: 22px;
+        text-align: center;
+    }
+
+
+    .content h1{
+        margin-left: 0px;
+        text-align: center;
+    }
+
+}
