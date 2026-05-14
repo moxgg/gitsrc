@@ -1,0 +1,47 @@
+.mainContent{
+    display: grid;
+    grid-template-columns: 200px 3fr 230px;    
+    gap: 30px;
+}
+.pageContent{
+    padding: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    max-height: auto;
+    
+}
+
+.pageContent h1,h2{
+    color: black;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.tipsNtricks{
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid black;
+    background: linear-gradient(135deg,var(--TipsAndTricksColour),#deff4a);
+    border-radius: 10px;
+    max-height: auto;   
+}
+
+.tipsNtricks h2{
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.tipstricksContent{
+    max-height: 700px;
+    overflow-y: auto;
+    color: black;
+    gap: 20px;
+ 
+}
+.tipstricksContent li{
+    padding: 10px;
+
+}
+

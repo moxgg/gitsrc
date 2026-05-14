@@ -1,0 +1,46 @@
+
+
+.sideNavigation {
+    margin-top: 5px;
+
+    height: auto;
+    background: linear-gradient(135deg, var(--SideBarColour), #ff8512);
+    
+    width: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid var(--OutlineColour);
+    border-radius: 10px;
+
+
+}
+
+.sideNavigation a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 30px;
+    text-align: center;
+    display: block;
+    padding: 15px;
+    border-top: 1px solid var(--OutlineColour);
+    border-bottom: 1px solid var(--OutlineColour);
+    text-shadow: 2px 2px 2px var(--ShadowColour);
+    -webkit-text-stroke: 1px var(--OutlineColour);
+    border-radius: 10px;
+
+}
+
+.sideNavigation a:hover {
+    background-color: var(--ActiveColour);
+    transform: scale(1.05);
+    transition: 0.1s ease;
+
+}
+.sideNavigation a.active{
+    background-color: var(--ActiveColour);
+}
+
+

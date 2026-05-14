@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartUtilities</title>
+    <link rel="stylesheet" href="cssFiles/reset.css">
+    <link rel="stylesheet" href="cssFiles/topBar.css">
+    <link rel="stylesheet" href="cssFiles/globals.css">
+    <link rel="stylesheet" href="cssFiles/sideNavigation.css">
+    <link rel="stylesheet" href="cssPageFiles/pageLayouts.css">
+    <link rel="stylesheet" href="cssFiles/mediaAdaption.css">
+    <link rel="stylesheet" href="cssPageFiles/pages/community.css">
+</head>
+<body>
+    
+    <!-- TOP BAR -->
+    <div class="topBar">
+        <div class="leftSide">
+            <img class="logo" src="images/SmartUtilities_LOGO.png" alt="our logo">
+        </div>
+        <h1 class="websiteName">SmartUtilities</h1>
+        <div class="rightSide">
+        <div class="otherItems">
+            <a class="profileHyperlink" href="otherHTMLfiles/notifications.html">🔔 Notifications</a>
+            <a class="profileHyperlink" href="otherHTMLfiles/login.html">👤Profile</a>
+        </div>
+        </div>
+    </div>   
+
+    <!-- MAIN PAGE -->
+    <div class="mainContent">
+        <!-- NAVIGATION BAR -->
+        <div class="sideNavigation">
+            <a href="menuPage.html" class="pageOne">📋 Menu</a>
+            <a href="overviewPage.html">📊 Overview</a>
+            <a href="devicesPage.html">🔌 Devices</a>
+            <a href="metersandratesPage.html">⚡ Meters and Rates</a>
+            <a href="educationPage.html">🎓 Education</a>
+            <a href="communityPage.html" class="active">👥 Community</a>
+            <a href="accountPage.html">👤 Account</a>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="pageContent">    
+            <div class="headerSection">
+                <h2>👥 Community</h2>
+                <button class="newPostBtn" onclick="openModal()">✏️ New Post</button>
+            </div>
+            
+            <div class="postsContainer">
+                <div class="post">
+                    <div class="postHeader">
+                        <div class="postAuthor">
+                            <div class="authorAvatar">👤</div>
+                            <div class="authorInfo">
+                                <span class="authorName">EcoWarrior</span>
+                                <span class="postTime">2 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="postContent">
+                        <h3>Solar Panel Installation Tips!</h3>
+                        <p>Just installed solar panels last month and our electricity bill dropped by 60%! Here are some tips for anyone considering it:</p>
+                        <ul>
+                            <li>Research local incentives and rebates</li>
+                            <li>Get multiple quotes from reputable installers</li>
+                            <li>Consider your roof's orientation and shading</li>
+                        </ul>
+                    </div>
+                    <div class="postFooter">
+                        <span class="postAction">👍 42</span>
+                        <span class="postAction">💬 18</span>
+                        <span class="postAction">🔄 Share</span>
+                    </div>
+                </div>
+                
+                <div class="post">
+                    <div class="postHeader">
+                        <div class="postAuthor">
+                            <div class="authorAvatar">🌱</div>
+                            <div class="authorInfo">
+                                <span class="authorName">GreenLiving</span>
+                                <span class="postTime">5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="postContent">
+                        <h3>Rainwater Harvesting System</h3>
+                        <p>Built a simple rainwater harvesting system for my garden. Super easy to set up and saves so much water during dry seasons!</p>
+                    </div>
+                    <div class="postFooter">
+                        <span class="postAction">👍 28</span>
+                        <span class="postAction">💬 12</span>
+                        <span class="postAction">🔄 Share</span>
+                    </div>
+                </div>
+                
+                <div class="post">
+                    <div class="postHeader">
+                        <div class="postAuthor">
+                            <div class="authorAvatar">💡</div>
+                            <div class="authorInfo">
+                                <span class="authorName">SmartSaver</span>
+                                <span class="postTime">Yesterday</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="postContent">
+                        <h3>LED vs Incandescent Bulbs</h3>
+                        <p>Switched all my bulbs to LED. They last 25x longer and use 75% less energy! The upfront cost is worth it in the long run.</p>
+                    </div>
+                    <div class="postFooter">
+                        <span class="postAction">👍 56</span>
+                        <span class="postAction">💬 23</span>
+                        <span class="postAction">🔄 Share</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal for New Post -->
+        <div id="postModal" class="modal">
+            <div class="modalContent">
+                <span class="closeBtn" onclick="closeModal()">&times;</span>
+                <h3>Create New Post</h3>
+                <input type="text" class="postTitle" placeholder="Post title...">
+                <textarea class="postContent" placeholder="Write your post here..."></textarea>
+                <button class="submitPostBtn" onclick="submitPost()">Post</button>
+            </div>
+        </div>
+
+        <!-- TIPS & TRICKS -->
+        <div class="tipsNtricks">
+            <h2>Tips & Tricks</h2>
+               <div class="tipstricksContent">
+                    <ul>
+                        <li>Turn off lights when leaving a room to save electricity.</li>
+                        <li>Fix leaking taps early to prevent water waste.</li>
+                        <li>Unplug chargers and devices when not in use.</li>
+                        <li>Use cold water for washing clothes when possible.</li>
+                        <li>Take shorter showers to reduce water consumption.</li>
+                        <li>Hang your clothes outside if possible! Avoids dryers.</li>
+                        <li>Minimise your dirty laundry!.</li>
+                        <li>Turn off lights when natural sunlight is enough.</li>
+                        <li>Close curtains during hot days to keep rooms cooler naturally.</li>
+                        <li>Use fans before turning on air conditioning.</li>
+                        <li>Turn off the tap while shaving or brushing your teeth.</li>
+                        <li>Wash full loads of clothes to save water and electricity.</li>
+                        <li>Check pipes regularly for hidden water leaks.</li>
+                        <li>Only boil the amount of water you need in the kettle.</li>
+                        <li>Use shorter washing machine cycles when possible.</li>
+                        <li>Take shorter showers instead of filling up a bath.</li>
+                        <li>Use a bucket to wash cars instead of a running hose.</li>
+                        <li>Keep air conditioner filters clean for better efficiency.</li>
+                        <li>Run dishwashers only when completely full.</li>
+                        <li>Use eco mode on appliances when available.</li>
+                        <li>Turn appliances off at the wall to avoid standby power usage.</li>
+                        <li>Collect rainwater for watering plants and gardens.</li>
+                        <li>Fix dripping taps immediately to avoid wasting water.</li>
+                        <li>Defrost frozen food naturally instead of using a microwave.</li>
+                        <li>Dry clothes on a clothesline instead of using a dryer.</li>
+                        <li>Keep fridge temperatures efficient to avoid extra power use.</li>
+                        <li>Water gardens during cooler parts of the day to reduce evaporation.</li>
+                    </ul>   
+                </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('postModal').style.display = 'block';
+        }
+        
+        function closeModal() {
+            document.getElementById('postModal').style.display = 'none';
+        }
+        
+        function submitPost() {
+            alert('Post submitted successfully! (This is a demo)');
+            closeModal();
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('postModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+:root{
+  /* =============== PAGE COLOURS =============== */
+  --TopBarColour: rgb(0,0,255);
+  --BoxShadowColour: black;
+  --BorderColour: black;
+  --SideBarColour: rgb(255, 251, 7);
+  --TipsAndTricksColour: rgb(34, 255, 0);
+  --BackgroundColour: rgb(203, 233, 255);
+  --ActiveColour:rgb(236, 186, 19);
+  --ShadowColour: rgba(0, 0, 0, 0.575);
+
+  /* =============== LOGIN CARD =============== */
+  --LoginCardColour:rgb(14, 179, 255);
+
+  /* =============== OTHER GLOBALS =============== */
+  --OutlineColour: black;
+
+
+  /* =============== EDUCATION PAGE =============== */
+  --HeaderTextColour:rgb(97, 91, 32);
+  --HeaderColourOne: rgb(255, 208, 0);
+  --HeaderColourTwo: rgb(222, 255, 74);
+
+
+  --VideosColour: rgb(76, 175, 80);
+  --VideosHoverColour: rgb(51, 114, 54);
+  --VideosTextColour:rgb(248, 252, 0);
+
+  --VideoHeaderColourOne:rgb(15, 207, 47);
+  --VideoHeaderColourTwo:rgb(15, 153, 38);
+
+  --VideosColourGradientOne:rgb(79, 158, 79);
+  --VideosColourGradientTwo:rgb(32, 146, 32);
+
+
+
+  --ComicsColour: rgb(155, 89, 182);
+  --ComicsHoverColour: rgb(130, 28, 156);
+  --ComicsTextColour: rgb(248, 252, 0);
+
+  --Comics123ColourOne: rgb(186, 104, 200);
+  --Comics123ColourTwo:rgb(123, 44, 191);
+
+  --Comics456ColourOne:rgb(129, 140, 248);
+  --Comics456ColourTwo: rgb(91, 33, 182);
+
+  --ComicsButtonColourOne: rgb(214, 16, 202);
+  --ComicsButtonColourTwo:rgb(198, 47, 188);
+
+
+  --GamesColour: rgb(52, 152, 219);
+  --GamesHoverColour: rgb(27, 91, 193);
+  --GamesTextColour: rgb(248, 252, 0);
+
+  --GamesButtonGradientOne:rgb(79, 158, 255);
+  --GamesButtonGradientTwo: rgb(18,77,180);
+
+  --GameOneFirstColour:#4361ee; 
+  --GameOneSecondColour:#1d4ed8;
+
+  --GameTwoFirstColour:#60a5fa;
+  --GameTwoSecondColour:#2563eb;
+
+  --GameThreeFirstColour:#38bdf8;
+  --GameThreeSecondColour:#0ea5e9;
+
+  --GameFourFirstColour:#93c5fd;
+  --GameFourSecondColour:#1e40af;
+
+
+  /* =============== DEVICES PAGE =============== */
+
+  --ChartLineElectric: #f39c12;
+  --ChartLineWater: #3498db;
+}
+
+*{
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+html{
+  background: linear-gradient(135deg,var(--BackgroundColour),#ace1f7);
+  zoom:80%;
+}
+
+
+/* =============== SCROLL BAR =============== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: yellow ;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: darkkhaki;
+    border-radius: 10px;
+
+}
+
+/* =============== HYPER LINKS =============== */
+
+a{
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+a:hover{
+  color: yellow;
+}
+
+.logo{
+  width:150px;
+  height:auto;
+}

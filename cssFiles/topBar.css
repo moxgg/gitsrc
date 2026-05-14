@@ -1,0 +1,35 @@
+
+.topBar{
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+  
+  background: linear-gradient(
+        135deg,
+        var(--TopBarColour),
+        #12bcff
+    );  color: white;
+
+
+  height: 100px;
+  padding: 20px;
+  border-radius: 20px;
+
+}
+
+.tipsAndTricksBar{
+  position: relative;
+  flex-wrap: wrap;
+}
+
+
+.websiteName{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  text-decoration: underline;
+}
+
